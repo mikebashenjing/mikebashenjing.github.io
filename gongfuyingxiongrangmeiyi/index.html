@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功夫英雄官网_功夫英雄世界武道赛_功夫英雄品牌故事</title>
+<meta name="description" content="功夫英雄官网，专注现代武道格斗与英雄文化，呈现功夫英雄俱乐部、赛事、训练课程与品牌资讯，弘扬东方武德与竞技精神。">
+<meta name="keywords" content="功夫英雄,功夫英雄官网,功夫英雄世界武道赛,功夫英雄品牌故事,功夫英雄俱乐部">
+<meta property="og:title" content="功夫英雄官网_功夫英雄世界武道赛_功夫英雄品牌故事">
+<meta property="og:description" content="功夫英雄官网，专注现代武道格斗与英雄文化，呈现功夫英雄俱乐部、赛事、训练课程与品牌资讯。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "功夫英雄",
+  "url": "https://www.gongfuyingxiong.com",
+  "description": "功夫英雄官网，现代武道格斗与英雄文化平台，含俱乐部、赛事、训练课程与品牌资讯。",
+  "slogan": "以武立身，以德立心",
+  "foundingDate": "2018",
+  "areaServed": "中国",
+  "sameAs": ["https://www.gongfuyingxiong.com/event"]
+}
+</script>
+<style>
+:root{
+  --primary:#b3273f;
+  --primary-dark:#7d1c2c;
+  --primary-light:#f6e3e6;
+  --ink:#1b1e24;
+  --ink-soft:#4a505c;
+  --line:#e2e0dc;
+  --surface:#ffffff;
+  --surface-alt:#f5f4f1;
+  --gold:#c08a2e;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,30,36,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--surface-alt);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.7rem 1.1rem;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.04em;color:var(--primary);
+}
+.logo span.mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 4px 12px rgba(179,39,63,.28);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:8px;
+  font-size:.95rem;color:var(--ink-soft);transition:.22s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--primary-light);color:var(--primary-dark)}
+.nav-list a.is-active{color:var(--primary);font-weight:700}
+
+/* 通用容器 */
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.4rem,5vw,4.2rem) 1.1rem}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--primary);font-weight:700;font-size:.85rem;letter-spacing:.18em;
+  display:inline-block;margin-bottom:.4rem;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-soft)}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(160deg,#22131a 0%,#3d1522 45%,#7d1c2c 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(circle at 82% 18%,rgba(192,138,46,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2.6rem,6vw,5rem) 1.1rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#f0c874}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#f0e6e8;max-width:36em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0}
+.hero-badges li{
+  font-size:.82rem;padding:.3rem .8rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.32);color:#fbeff1;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(179,39,63,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c9334c;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.46)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14)}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 22px 50px rgba(0,0,0,.4);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.4rem;margin-top:-2rem;position:relative;z-index:2;
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--primary)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* 品牌故事 */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.story-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story-list{list-style:none;padding:0;margin:0}
+.story-list li{padding:.7rem 0;border-bottom:1px dashed var(--line);display:flex;gap:.7rem}
+.story-list li b{color:var(--primary);flex:0 0 auto}
+
+/* 赛事卡片 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.is-active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700}
+.event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--surface);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid transparent;transition:.25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);border-color:var(--primary-light)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{color:var(--ink-soft);font-size:.93rem;flex:1}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.15rem .6rem;border-radius:6px;
+  background:var(--primary-light);color:var(--primary-dark);font-weight:700;margin-bottom:.6rem;
+}
+.meta-row{display:flex;align-items:center;gap:.8rem;margin-top:.8rem;font-size:.85rem;color:var(--ink-soft)}
+.action-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.action-btn:hover{border-color:var(--primary);color:var(--primary)}
+.action-btn.is-liked{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark);font-weight:700}
+.action-btn.is-saved{background:var(--gold);border-color:var(--gold);color:#fff;font-weight:700}
+
+/* 训练课程 */
+.course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.course{
+  background:var(--surface);border-radius:var(--radius);padding:1.4rem;
+  border-left:4px solid var(--primary);box-shadow:var(--shadow);transition:.25s;
+}
+.course:hover{transform:translateY(-4px);border-left-color:var(--gold)}
+.course h3{color:var(--primary-dark)}
+.course p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.6rem}
+.course .level{font-size:.8rem;color:var(--gold);font-weight:700}
+
+/* 评论 */
+.comment-panel{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.4rem}
+.comment-item{padding:1rem 0;border-bottom:1px solid var(--line)}
+.comment-item:last-of-type{border-bottom:none}
+.comment-head{display:flex;justify-content:space-between;gap:.8rem;font-size:.88rem;color:var(--ink-soft);margin-bottom:.3rem}
+.comment-head b{color:var(--ink)}
+.comment-hidden{display:none}
+.comment-actions{display:flex;gap:.6rem;margin-top:1rem}
+
+/* FAQ */
+.faq-item{
+  background:var(--surface);border-radius:12px;margin-bottom:.7rem;
+  box-shadow:0 4px 14px rgba(27,30,36,.06);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--primary);font-weight:700;transition:.25s}
+.faq-item.is-open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.is-open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{color:var(--ink-soft);font-size:.94rem;margin:0}
+
+/* 页脚 */
+.site-footer{background:#221820;color:#e8dfe2;margin-top:1rem}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:2.6rem 1.1rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{color:#bfb3b8;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a:hover{color:#f0c874}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);max-width:1180px;margin:0 auto;
+  padding:1rem 1.1rem;font-size:.83rem;color:#9d9096;display:flex;flex-wrap:wrap;
+  gap:.6rem;justify-content:space-between;
+}
+
+/* 悬浮按钮与 Toast */
+.fab{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1rem;box-shadow:0 8px 20px rgba(179,39,63,.35);
+  transition:.22s;
+}
+.fab button:hover{background:var(--primary-dark);transform:translateY(-3px)}
+.fab button#toTop{opacity:0;pointer-events:none;background:var(--ink)}
+.fab button#toTop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:80;transition:transform .3s ease;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:var(--surface);
+    border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .4rem;border-bottom:1px solid var(--line);border-radius:0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr}
+  .section{padding:2rem 1rem}
+  .fab button{width:42px;height:42px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo" aria-label="功夫英雄官网首页">
+      <span class="mark" aria-hidden="true">武</span>功夫英雄
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#story" class="is-active">品牌故事</a></li>
+        <li><a href="#event">英雄赛事</a></li>
+        <li><a href="#course">武道课程</a></li>
+        <li><a href="#voices">英雄之声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">功夫英雄：让每一次<em>出拳</em>，都成为自己的英雄时刻</h1>
+        <p class="lead">功夫英雄官网是面向现代武道格斗者的品牌平台。我们以东方武德为根，以科学训练为骨，串联俱乐部、赛事、课程与社区，让热爱功夫的人彼此看见，让英雄气在汗水里生长。</p>
+        <ul class="hero-badges">
+          <li>世界武道赛年度赛季</li>
+          <li>全国 68 家功夫英雄俱乐部</li>
+          <li>青训 · 成人 · 职业三条线</li>
+          <li>武德并重 · 安全对抗</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#event">查看英雄赛事</a>
+          <a class="btn btn-ghost" href="#course">了解武道课程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=900&q=70"
+             alt="功夫英雄训练场上，学员在拳击沙袋前练习出拳动作" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" role="list" aria-label="功夫英雄品牌数据">
+    <div class="stat" role="listitem"><b>68</b><span>家授权俱乐部</span></div>
+    <div class="stat" role="listitem"><b>2.4万</b><span>在册学员</span></div>
+    <div class="stat" role="listitem"><b>126</b><span>场年度赛事</span></div>
+    <div class="stat" role="listitem"><b>12年</b><span>品牌沉淀</span></div>
+  </div>
+
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="section-head">
+      <span class="kicker">Brand Story</span>
+      <h2 id="storyTitle">功夫英雄的品牌故事：从一间旧武馆到今天</h2>
+      <p>功夫英雄起步于 2014 年南方一间不足百平方米的旧武馆。几位拳手与教练相信，功夫不该只留在电影里，它应该被日常地练、被认真地打、被堂堂正正地传下去。十二年里，我们把这份想法做成了一整套完整的体系。</p>
+    </div>
+    <div class="story-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=900&q=70"
+             alt="功夫英雄成员在木质训练空间内围坐交流武道心得" loading="lazy" width="900" height="600">
+      </figure>
+      <div>
+        <p>我们坚持三件事：第一，先教人站稳，再教人出拳；第二，训练强度必须和安全边界同时存在；第三，任何一场比赛结束后，双方要相互行礼。这三点被写进功夫英雄教练手册的第一页，也是所有授权场馆的准入底线。</p>
+        <ul class="story-list">
+          <li><b>2014</b><span>第一间功夫英雄武馆开馆，首期学员仅 17 人。</span></li>
+          <li><b>2018</b><span>创办功夫英雄世界武道赛，首届赛事 6 个级别、8 个城市联动。</span></li>
+          <li><b>2022</b><span>推出青少年武德青训体系，覆盖 300 余所社区学校。</span></li>
+          <li><b>2026</b><span>俱乐部网络达到 68 家，年度赛事 126 场，课程体系全面数字化。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="event" aria-labelledby="eventTitle">
+    <div class="section-head">
+      <span class="kicker">Events</span>
+      <h2 id="eventTitle">功夫英雄世界武道赛与线下活动</h2>
+      <p>赛季从三月延续到十一月，分为城市挑战赛、区域选拔赛与年度总决赛三层。以下内容可按类型筛选，点击卡片上的按钮可收藏你关注的场次。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="赛事类型筛选">
+      <button class="chip is-active" data-filter="all">全部</button>
+      <button class="chip" data-filter="match">格斗赛事</button>
+      <button class="chip" data-filter="camp">训练营</button>
+      <button class="chip" data-filter="show">英雄之夜</button>
+    </div>
+
+    <div class="event-grid" id="eventGrid">
+      <article class="card" data-type="match">
+        <img src="https://images.unsplash.com/photo-1591115765373-5207764f72e7?auto=format&fit=crop&w=700&q=70"
+             alt="功夫英雄世界武道赛擂台上的选手对峙场面" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">格斗赛事</span>
+          <h3>功夫英雄世界武道赛 · 华东选拔赛</h3>
+          <p>六个级别的区域选拔，采用国际通行的计分规则，全程由持证裁判执裁，赛后有公开战报。</p>
+          <div class="meta-row">
+            <button class="action-btn like-btn" data-count="412"><span>♥</span> 412</button>
+            <button class="action-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="camp">
+        <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=700&q=70"
+             alt="功夫英雄暑期训练营中教练带学员进行站架与步法练习" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">训练营</span>
+          <h3>暑期功夫英雄青训营</h3>
+          <p>面向 10 至 16 岁学员，为期两周，包含体能基础、防身技巧与武德礼仪课程。</p>
+          <div class="meta-row">
+            <button class="action-btn like-btn" data-count="268"><span>♥</span> 268</button>
+            <button class="action-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="show">
+        <img src="https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=700&q=70"
+             alt="英雄之夜活动中，功夫英雄学员进行集体套路展示" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">英雄之夜</span>
+          <h3>英雄之夜 · 年度套路展演</h3>
+          <p>把传统套路与现代舞台结合，俱乐部学员登台展示一年所学的完整成果。</p>
+          <div class="meta-row">
+            <button class="action-btn like-btn" data-count="531"><span>♥</span> 531</button>
+            <button class="action-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="match">
+        <img src="https://images.unsplash.com/photo-1533681904393-9ab6eee7e408?auto=format&fit=crop&w=700&q=70"
+             alt="功夫英雄擂台赛决赛中，两位选手佩戴护具进行拳法对练" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">格斗赛事</span>
+          <h3>功夫英雄年度总决赛</h3>
+          <p>赛季收官之战，各地区选拔优胜者同台竞技，决出年度功夫英雄称号。</p>
+          <div class="meta-row">
+            <button class="action-btn like-btn" data-count="796"><span>♥</span> 796</button>
+            <button class="action-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="course" aria-labelledby="courseTitle">
+    <div class="section-head">
+      <span class="kicker">Training</span>
+      <h2 id="courseTitle">功夫英雄武道课程：三条线，一套标准</h2>
+      <p>无论你是第一次走进武馆，还是准备站上擂台，课程都从同一个起点开始——学会保护自己，再学会战胜对手。每个课程模块都配有考核节点与阶段目标。</p>
+    </div>
+    <div class="course-grid">
+      <div class="course">
+        <span class="level">入门线</span>
+        <h3>站桩与体能基础</h3>
+        <p>从呼吸、重心、步法开始，配合关节活动度与核心力量训练，帮助零基础学员建立稳定身体控制。</p>
+      </div>
+      <div class="course">
+        <span class="level">进阶线</span>
+        <h3>拳腿组合与对练</h3>
+        <p>在护具保护下完成循序渐进的接触式训练，重点学习距离判断、节奏变化与防守反击时机。</p>
+      </div>
+      <div class="course">
+        <span class="level">职业线</span>
+        <h3>擂台备战营</h3>
+        <p>针对赛事选手的周期性训练，包含力量储备、赛前减重、战术拆解与模拟回合，由资深教练跟组。</p>
+      </div>
+      <div class="course">
+        <span class="level">青少年</span>
+        <h3>武德青训课程</h3>
+        <p>以趣味体能、防身意识、专注力训练为核心，同时融入礼仪与规则教育，帮助孩子建立自律。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices" aria-labelledby="voiceTitle">
+    <div class="section-head">
+      <span class="kicker">Voices</span>
+      <h2 id="voiceTitle">英雄之声：学员与教练的真实记录</h2>
+      <p>功夫英雄社区里每天都有新的故事。下面摘录了部分学员与教练的分享，时间均为 2026 年赛季记录。</p>
+    </div>
+    <div class="comment-panel">
+      <div class="comment-item">
+        <div class="comment-head"><b>林知远 · 上海俱乐部学员</b><span>2026-11-08</span></div>
+        <p>刚开始我连三分钟站桩都坚持不了。现在能打满三个回合的对练，最明显的变化不是出拳变重，而是心里不慌了。</p>
+      </div>
+      <div class="comment-item">
+        <div class="comment-head"><b>周敏 · 广州授权馆教练</b><span>2026-10-19</span></div>
+        <p>功夫英雄的教练手册把安全流程写得很细，赛前检查、击打强度控制、赛后拉伸都有标准，这让我们带新人心里有底。</p>
+      </div>
+      <div class="comment-item comment-hidden" id="moreComment">
+        <div class="comment-head"><b>高聿 · 武德青训家长</b><span>2026-09-27</span></div>
+        <p>孩子练了半年，最大的收获是懂得在上台前后向对手行礼，也学会了输了之后先复盘再难过。</p>
+      </div>
+      <div class="comment-actions">
+        <button class="action-btn" id="expandComment" aria-expanded="false">展开更多留言</button>
+        <button class="action-btn" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">关于功夫英雄的常见问题</h2>
+      <p>点击问题即可展开答案。若仍有疑问，可在各俱乐部前台留下联系方式，工作人员会安排回访。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">零基础可以直接报名功夫英雄的课程吗？</button>
+        <div class="faq-a"><p>可以。入门线的站桩与体能基础课程面向完全没有格斗经验的人，前四周不安排接触式训练，先解决动作规范与身体适应问题。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">功夫英雄世界武道赛如何报名参赛？</button>
+        <div class="faq-a"><p>参赛者需在授权俱乐部完成相应级别的考核，由俱乐部统一提交报名资料。城市挑战赛与区域选拔赛开放个人报名通道，年度总决赛需凭赛季积分入围。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">训练过程中的安全如何保障？</button>
+        <div class="faq-a"><p>所有接触式训练必须佩戴护头、护齿与拳套，教练根据学员状态分配对抗强度。每节课包含充分的热身与拉伸，赛前执行统一体检流程。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不同城市的功夫英雄俱乐部课程是否一致？</button>
+        <div class="faq-a"><p>课程框架由总部统一下发，教练需通过统一认证。各馆可在俱乐部特色模块上做本地化调整，但安全规范与考核标准完全一致。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>功夫英雄</h3>
+      <p>功夫英雄官网是功夫英雄品牌的官方信息窗口，持续发布赛事公告、课程更新与俱乐部动态，记录每一个愿意站上训练场的普通人。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#event">英雄赛事</a></li>
+        <li><a href="#course">武道课程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系方式</h3>
+      <ul>
+        <li>咨询热线：400-800-1688</li>
+        <li>合作邮箱：hello@gongfuyingxiong.com</li>
+        <li>总部地址：杭州市西湖区武道街 12 号</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 功夫英雄 版权所有</span>
+    <span>以武立身 · 以德立心</span>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="toTop" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav-list a').forEach(function(a){ a.classList.remove('is-active'); });
+      e.target.classList.add('is-active');
+    }
+  });
+
+  /* 赛事类型筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#eventGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      var type = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var match = (type === 'all') || (card.getAttribute('data-type') === type);
+        card.style.display = match ? '' : 'none';
+      });
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      btn.setAttribute('data-count', liked ? base + 1 : base);
+      btn.innerHTML = '<span>♥</span> ' + (liked ? base + 1 : base);
+      showToast(liked ? '已为本场赛事点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入我的赛事清单' : '已移出赛事清单');
+    });
+  });
+
+  /* 评论展开 */
+  var moreComment = document.getElementById('moreComment');
+  var expandBtn = document.getElementById('expandComment');
+  expandBtn.addEventListener('click', function(){
+    var hidden = moreComment.classList.toggle('comment-hidden');
+    var expanded = !hidden;
+    expandBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    expandBtn.textContent = expanded ? '收起留言' : '展开更多留言';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮联动 */
+  var sections = ['story','event','course','voices','faq'];
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ current = id; }
+    });
+    if(!current) return;
+    document.querySelectorAll('.nav-list a').forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
